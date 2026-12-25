@@ -10,7 +10,7 @@ GIT
 
 GIT
   remote: https://github.com/tulibraries/lc_solr_sortable
-  revision: c88efb824da3e949a215811dda0b4de0e9c7b0e1
+  revision: 37351b5b67e1e0858d4f13dbc4cbe23f38a9a1eb
   branch: main
   specs:
     lc_solr_sortable (0.1.0)
